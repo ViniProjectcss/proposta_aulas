@@ -61,6 +61,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gray);outline-offse
 .como li{border-left:5px solid var(--or);padding-left:1rem;margin-bottom:1.3rem}.como li b{display:block}.como li span{color:var(--mut);font-size:.95rem}
 .teia{margin:0;text-align:center;align-self:start}.teia svg{width:100%;max-width:340px}.teia figcaption{font-size:.85rem;color:var(--mut)}
 @media(min-width:700px){.como{grid-template-columns:1fr 1fr}}
+.rec{display:inline-block;margin:0 0 1.6rem .8rem;vertical-align:top;padding:1rem 1.2rem;border:2px solid var(--or);border-radius:10px;background:var(--paper);color:var(--gray);font:700 .95rem Figtree,sans-serif;cursor:pointer}.rec[aria-pressed="true"]{background:var(--or)}.rec[aria-pressed="true"]::before{content:"✓ "}@media(max-width:640px){.rec{margin-left:0}}
 </style>
 </head>
 <body>
@@ -99,7 +100,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gray);outline-offse
   
 </div></section>
 
-<section id="funciona" class="sec"><div class="wrap"><h2>Como o site funciona</h2><div class="como"><div><h3>Para o aluno</h3><ul><li><b>Locais e agendamento</b><span>O aluno entra, vê os locais de aula e agenda a sua.</span></li><li><b>Painel próprio</b><span>Cada aluno tem o seu painel.</span></li><li><b>Aviso de aulas pendentes</b><span>O aluno é avisado das aulas que ainda tem pendentes.</span></li><li><b>Teia e desempenho pessoal</b><span>Um gráfico mostra a evolução de cada aluno.</span></li></ul></div><div><h3>Pagamentos</h3><ul><li><b>Pix ou cartão de crédito</b><span>O aluno escolhe como pagar.</span></li><li><b>Recorrência, o diferencial</b><span>A mensalidade no cartão é cobrada automaticamente.</span></li><li><b>Integração com o banco</b><span>O sistema de pagamento é conectado ao seu banco Felipe.</span></li></ul></div><div><h3>Para o professor</h3><ul><li><b>Painel só do professor</b><span>Área exclusiva e personalizada.</span></li><li><b>Layout totalmente personalizado</b><span>A página com as suas cores, fotos e textos.</span></li></ul></div><figure class="teia"><svg viewBox="-150 -125 300 250" role="img" aria-label="Exemplo de teia de desempenho do aluno">
+<section id="funciona" class="sec"><div class="wrap"><h2>Como o site funciona</h2><div class="como"><div><h3>Para o aluno</h3><ul><li><b>Locais e agendamento</b><span>O aluno entra, vê os locais de aula e agenda a sua.</span></li><li><b>Painel próprio</b><span>Cada aluno tem o seu painel.</span></li><li><b>Aviso de aulas pendentes</b><span>O aluno é avisado das aulas que ainda tem pendentes.</span></li><li><b>Teia e desempenho pessoal</b><span>Um gráfico mostra a evolução de cada aluno.</span></li></ul></div><div><h3>Pagamentos</h3><ul><li><b>Pix ou cartão de crédito</b><span>O aluno escolhe como pagar.</span></li><li><b>Recorrência, o diferencial</b><span>A mensalidade no cartão é cobrada automaticamente. Opcional: + R$ 500.</span></li><li><b>Integração com o banco</b><span>O sistema de pagamento é conectado ao banco.</span></li></ul></div><div><h3>Para o professor</h3><ul><li><b>Painel só do professor</b><span>Área exclusiva e personalizada.</span></li><li><b>Layout totalmente personalizado</b><span>A página com as suas cores, fotos e textos.</span></li></ul></div><figure class="teia"><svg viewBox="-150 -125 300 250" role="img" aria-label="Exemplo de teia de desempenho do aluno">
 <g fill="none" stroke="#c9c7c0"><path d="M0-90 86-28 53 73-53 73-86-28Z"/><path d="M0-60 57-19 35 49-35 49-57-19Z"/><path d="M0-30 29-9 18 24-18 24-29-9Z"/><path d="M0 0V-90M0 0 86-28M0 0 53 73M0 0-53 73M0 0-86-28"/></g>
 <path d="M0-72 71-23 30 41-42 58-49-16Z" fill="#f26a1b55" stroke="#f26a1b" stroke-width="3"/>
 <g font-size="11" font-weight="700" fill="#2a2b2d" text-anchor="middle"><text y="-100">Equilíbrio</text><text x="113" y="-28">Técnica</text><text x="66" y="92">Evolução</text><text x="-66" y="92">Controle</text><text x="-113" y="-28">Presença</text></g></svg><figcaption>Exemplo de teia do aluno</figcaption></figure></div></div></section>
@@ -107,7 +108,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gray);outline-offse
 <section id="beneficios" class="sec"><div class="wrap">
   <p class="eyebrow rv">Benefícios</p><h2 class="rv">Tudo o que o seu negócio precisa, <span class="grad">em um só sistema.</span></h2>
   <div class="grid g4">
-  <article class="card rv"><span class="num">01</span><h3>Vitrine que vende</h3><p>Página inicial com planos, locais e horários visíveis sem precisar de login.</p></article><article class="card rv"><span class="num">02</span><h3>Pix e cartão integrados</h3><p>O cliente escolhe o plano e paga na hora, do jeito que preferir.</p></article><article class="card rv"><span class="num">03</span><h3>Cobrança recorrente</h3><p>Mensalidades no cartão renovam automaticamente.</p></article><article class="card rv"><span class="num">04</span><h3>Área do aluno</h3><p>Próxima aula, reservas e dependentes em um painel feito para qualquer dispositivos.</p></article><article class="card rv"><span class="num">05</span><h3>Painel administrativo</h3><p>Alunos, aulas, pagamentos e financeiro em um só lugar.</p></article><article class="card rv"><span class="num">06</span><h3>Equipe com permissões</h3><p>Cada colaborador vê só o que precisa. Você cria, troca senha, desativa ou exclui.</p></article><article class="card rv"><span class="num">07</span><h3>Personalização total</h3><p>Cores, fotos, textos, tags e cards mudam por um painel, sem programar.</p></article><article class="card rv"><span class="num">08</span><h3>Acesso seguro</h3><p>Login protegido para alunos e equipe, com senhas e permissões sob seu controle.</p></article>
+  <article class="card rv"><span class="num">01</span><h3>Vitrine que vende</h3><p>Página inicial com planos, locais e horários visíveis sem precisar de login.</p></article><article class="card rv"><span class="num">02</span><h3>Pix e cartão integrados</h3><p>O cliente escolhe o plano e paga na hora, do jeito que preferir.</p></article><article class="card rv"><span class="num">03</span><h3>Cobrança recorrente</h3><p>Mensalidades no cartão renovam automaticamente.</p></article><article class="card rv"><span class="num">04</span><h3>Área do aluno</h3><p>Próxima aula, reservas e dependentes em um painel feito para o celular.</p></article><article class="card rv"><span class="num">05</span><h3>Painel administrativo</h3><p>Alunos, aulas, pagamentos e financeiro em um só lugar.</p></article><article class="card rv"><span class="num">06</span><h3>Equipe com permissões</h3><p>Cada colaborador vê só o que precisa. Você cria, troca senha, desativa ou exclui.</p></article><article class="card rv"><span class="num">07</span><h3>Personalização total</h3><p>Cores, fotos, textos, tags e cards mudam por um painel, sem programar.</p></article><article class="card rv"><span class="num">08</span><h3>Acesso seguro</h3><p>Login protegido para alunos e equipe, com senhas e permissões sob seu controle.</p></article>
   </div>
 </div></section>
 
@@ -131,11 +132,12 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gray);outline-offse
     <button class="on" data-dom="own" type="button">Já tenho domínio</button>
     <button data-dom="new" type="button">Preciso de domínio</button>
   </div>
+  <button id="rec" class="rec" type="button" aria-pressed="false">+ Cartão recorrente · R$ 500</button>
   <div class="grid g2 price-grid">
     <article class="card price big rv"><span class="tag">Implementação · pagamento único</span>
       <div class="amount"><small>R$</small><b id="setup" data-v="1000">1.000,00</b></div>
       <p class="note" id="setup-note">Você já tem um domínio próprio.</p>
-      <ul class="ticks"><li>Instalação no servidor</li><li>Conexão com o banco de dados</li><li>Site pronto no ar e funcionando</li><li id="dom-line" hidden>Registro do domínio</li></ul></article>
+      <ul class="ticks"><li>Instalação no servidor</li><li>Conexão com o banco de dados</li><li>Site pronto no ar e funcionando</li><li id="dom-line" hidden>Registro do domínio</li><li id="rec-line" hidden>Cobrança recorrente no cartão</li></ul></article>
     <article class="card price rv"><span class="tag">Mensalidade</span>
       <div class="amount"><small>R$</small><b>300,00</b><em>/mês</em></div>
       <p class="note">Cobrada a partir de 30 dias após a data de instalação.</p>
@@ -147,7 +149,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gray);outline-offse
 </div></section>
 
 <section class="sec"><div class="wrap"><div class="final rv">
-  <h2>Vamos colocar <span data-client></span> no ar?</h2>
+  <h2>Vamos colocar <span data-client>Grupo G4</span> no ar?</h2>
   <p class="lead">Fale comigo e aprovamos hoje. A instalação começa assim que você confirmar.</p>
   <div class="cta c"><a class="btn" id="wa" href="https://wa.me/5511976867056?text=Quero%20aprovar%20a%20proposta" target="_blank" rel="noopener">Aprovar proposta no WhatsApp</a></div>
   <p class="sign">Vinicius Macedo & Alisson Cruz · Desenvolvedor Full Stack</p>
@@ -168,14 +170,16 @@ $$('.rv').forEach((e,i)=>{e.style.setProperty('--d',(i%4)*70+'ms');reduce?e.clas
 // brilho que segue o cursor nos cards
 $$('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')}));
 // valor da implementação com/sem domínio
-const out=$('#setup');let cur=P.setup;
+const out=$('#setup');let cur=P.setup,dom=false,rec=false;
+const total=()=>(dom?P.setup_domain:P.setup)+(rec?500:0);
 function tween(to){if(reduce){out.textContent=brl(to);cur=to;return}
   const from=cur,t0=performance.now();cur=to;
   (function f(t){const k=Math.min(1,(t-t0)/450),e=1-Math.pow(1-k,3);out.textContent=brl(from+(to-from)*e);if(k<1)requestAnimationFrame(f)})(t0)}
 $$('.seg button').forEach(b=>b.addEventListener('click',()=>{
   $$('.seg button').forEach(x=>x.classList.toggle('on',x===b));
   const novo=b.dataset.dom==='new';
-  tween(novo?P.setup_domain:P.setup);
+  dom=novo;tween(total());
   $('#setup-note').textContent=novo?'Implementação completa + registro do domínio.':'Você já tem um domínio próprio.';
-  $('#dom-line').hidden=!novo}));</script>
+  $('#dom-line').hidden=!novo}));
+$('#rec').addEventListener('click',e=>{rec=!rec;e.currentTarget.setAttribute('aria-pressed',rec);$('#rec-line').hidden=!rec;tween(total())});</script>
 </body></html>
