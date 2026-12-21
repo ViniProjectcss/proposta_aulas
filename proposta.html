@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Proposta · Plataforma de vendas, agenda e pagamentos</title>
+<meta name="claude:search" content="Proposta comercial em página única para um sistema de site com planos, horários, painel do aluno e painel administrativo. Mostra pagamento por Pix e cartão de crédito com recorrência, benefícios, o que está incluso e valores (implantação e mensalidade). Visual claro em off-white, laranja e cinza escuro, responsivo para celular, tablet e desktop.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--off:#f2f1ee;--paper:#fbfaf8;--gray:#2a2b2d;--gray2:#38393c;--or:#f26a1b;--mut:#5b5c60;--line:#d8d6d0}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:var(--off);color:var(--gray);font:400 17px/1.6 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,.logo,.amount,.strip b,.step b{font-family:"Bricolage Grotesque",Figtree,sans-serif}
+h1{font-size:clamp(2.7rem,6.4vw,5.2rem);line-height:.98;letter-spacing:-.035em;margin:0 0 1.5rem;font-weight:800}
+h2{font-size:clamp(2.1rem,4.6vw,3.6rem);line-height:1.02;letter-spacing:-.03em;margin:0 0 2.8rem;max-width:18ch}
+h3{margin:0 0 .4rem;font-size:1.35rem;line-height:1.2}p{margin:0}a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto}.lead{color:var(--mut);font-size:1.2rem;max-width:48ch}
+.eyebrow{display:none}.hero .eyebrow{display:block;margin:0 0 1.4rem;font-weight:600;border-left:5px solid var(--or);padding-left:.8rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.2rem;padding:0 1.7rem;border-radius:6px;background:var(--or);color:#1b1b1c;font-weight:700}
+.btn:hover{filter:brightness(1.08)}.btn.ghost{background:none;border:2px solid var(--gray);color:var(--gray)}.btn.sm{min-height:2.5rem;padding:0 1.1rem;font-size:.92rem}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gray);outline-offset:3px;box-shadow:0 0 0 7px #fff}
+.nav{position:sticky;top:0;z-index:9;background:var(--off);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;justify-content:space-between;align-items:center;height:4.4rem}.nav nav{display:none;gap:2rem;font-weight:500}
+.logo{display:flex;gap:.6rem;align-items:center;font-weight:800;font-size:1.25rem}.logo i{width:1.1rem;height:1.1rem;background:var(--or)}
+.hero{padding:clamp(3rem,7vw,6.5rem) 0}.hero-in{display:grid;gap:3.5rem;align-items:center}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin:2rem 0}.cta.c{justify-content:center}
+.pills{display:flex;flex-wrap:wrap;gap:1.4rem;list-style:none;padding:0;margin:0;color:var(--mut);font-weight:600;font-size:.92rem}.pills li::before{content:"✓ ";color:#b4480a}
+.devices{position:relative;padding:2rem 1.2rem 3.5rem;background:linear-gradient(var(--or),var(--or)) right top/78% 88% no-repeat}
+.laptop,.phone{background:var(--paper);border:8px solid var(--gray);border-radius:14px;box-shadow:0 30px 50px -28px #0008}
+.phone{position:absolute;right:-.3rem;bottom:0;width:33%;min-width:7.5rem;border-radius:26px}
+.bar{display:none}.screen{display:grid;gap:.9rem;padding:1.1rem}.phone .screen{padding:.7rem}
+.m-nav{display:flex;gap:.5rem;align-items:center}.m-nav b{width:1rem;height:1rem;background:var(--or)}.m-nav span{width:2.2rem;height:.35rem;background:var(--line)}.m-nav span:first-of-type{margin-left:auto}
+.m-hero b{display:block;height:1rem;width:80%;margin-bottom:.45rem;background:var(--gray)}.m-hero b.s{width:52%}.mb{display:block;width:5rem;height:1.5rem;margin-top:.8rem;border-radius:4px;background:var(--or)}
+.m-tags{display:flex;gap:1.2rem;overflow:hidden;white-space:nowrap;padding:.5rem;background:var(--gray);color:#fff;font-size:.72rem;font-weight:700}.m-tags em{font-style:normal}
+.m-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}.m-cards u{height:4.4rem;border-radius:6px;background:#e6e4de;border-bottom:5px solid var(--or)}.m-cards.v{grid-template-columns:1fr 1fr}
+.pay{display:flex;gap:.3rem}.pay span{flex:1;text-align:center;font-size:.65rem;font-weight:700;border:1px solid var(--line);padding:.3rem}.pay .on{background:var(--gray);color:#fff}
+.strip,#controle,.final{background:var(--gray);color:var(--off)}
+.strip-in{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;padding:2rem 0}.strip b{display:block;font-size:clamp(1.1rem,3.4vw,2.2rem);color:var(--or)}.strip span{font-size:.9rem;color:#c9c8c4}
+.sec{padding:clamp(4.5rem,9vw,8rem) 0}.grid{display:grid;gap:1.2rem}
+#beneficios .grid{gap:2.8rem 2rem}#beneficios .card{border-top:3px solid var(--gray);padding-top:1.2rem}#beneficios .card p{color:var(--mut)}
+.num{display:block;font-weight:800;color:#b4480a;margin-bottom:1.6rem}#beneficios .num{display:none}
+#pagamentos{background:var(--or);color:#1b1b1c}#pagamentos h2{font-size:clamp(2.6rem,7vw,5.6rem);max-width:14ch}
+.pay-card{background:var(--paper);padding:2rem;border-radius:10px}.ico{display:none}
+.split{display:grid;gap:3rem;align-items:center}#controle .lead{color:#c9c8c4}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;padding:0;margin:0}.chips li{padding:.7rem 1rem;background:var(--gray2);border-radius:6px;font-weight:500}.chips .more{background:var(--or);color:#1b1b1c}
+.seg{display:inline-flex;flex-wrap:wrap;gap:4px;padding:4px;margin-bottom:1.6rem;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+.seg button{border:0;background:none;padding:.7rem 1.1rem;border-radius:6px;font:600 .95rem Figtree,sans-serif;color:var(--mut);cursor:pointer}.seg .on{background:var(--gray);color:#fff}
+.price{padding:clamp(1.5rem,4vw,2.8rem);border-radius:12px;background:var(--paper);border:1px solid var(--line)}.price.big{background:var(--gray);color:var(--off);border:0;border-top:10px solid var(--or)}
+.tag{font-weight:700}.amount{display:flex;align-items:baseline;gap:.4rem;margin:1rem 0}.amount b{font-size:clamp(3rem,8vw,5.4rem);line-height:1;letter-spacing:-.04em}.amount em{font-style:normal}
+.note{margin-bottom:1.5rem;min-height:3.2em}.ticks{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}.ticks li::before{content:"✓";color:var(--or);font-weight:800;margin-right:.7rem}
+.fine{margin-top:1.4rem;font-size:.9rem;color:var(--mut);max-width:75ch}
+.steps{display:grid;gap:1.8rem;margin-top:4rem}.step{display:grid;gap:.3rem;align-content:start;border-top:3px solid var(--line);padding-top:1rem}.step:first-child{border-color:var(--or)}.step i{font-style:normal;font-weight:800;color:#b4480a}.step b{font-size:1.25rem}.step span{color:var(--mut);font-size:.95rem}
+.final{text-align:center;padding:clamp(3rem,8vw,6rem) 1.5rem;border-radius:16px;border-bottom:12px solid var(--or)}.final h2,.final .lead{margin-inline:auto}.final .lead{color:#c9c8c4}.sign{color:#c9c8c4}
+.foot{padding:0 0 6rem;text-align:center;color:var(--mut);font-size:.88rem}
+.fab{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:8}
+@media(min-width:640px){.g2,.g3,.g4,.steps{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.nav nav{display:flex}.hero-in{grid-template-columns:1.05fr .95fr}.split{grid-template-columns:1fr 1.15fr}.g3{grid-template-columns:repeat(3,1fr)}.g4,.steps{grid-template-columns:repeat(4,1fr)}.price-grid{grid-template-columns:1.25fr 1fr}.fab{display:none}.foot{padding-bottom:2rem}}
+@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}.nav,.fab,.seg{display:none}.sec{padding:2.5rem 0}.card,.price,.final,.step{break-inside:avoid}}
+#funciona{background:var(--paper)}.como{display:grid;gap:2.5rem}.como ul{list-style:none;margin:1rem 0 0;padding:0}
+.como li{border-left:5px solid var(--or);padding-left:1rem;margin-bottom:1.3rem}.como li b{display:block}.como li span{color:var(--mut);font-size:.95rem}
+.teia{margin:0;text-align:center;align-self:start}.teia svg{width:100%;max-width:340px}.teia figcaption{font-size:.85rem;color:var(--mut)}
+@media(min-width:700px){.como{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap nav-in">
+  <a class="logo" href="#top"><i></i>Proposta</a>
+  <nav><a href="#funciona">Como funciona</a><a href="#beneficios">Benefícios</a><a href="#pagamentos">Pagamentos</a><a href="#controle">Você no controle</a><a href="#valores">Valores</a></nav>
+  <a class="btn sm" href="#valores">Ver valores</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap hero-in">
+  <div class="hero-copy rv">
+    <p class="eyebrow">Proposta · 21/12/2026</p>
+    <h1>Seu negócio vendendo, agendando e <span class="grad">cobrando no automático.</span></h1>
+    <p class="lead">Site profissional com planos, horários, painel do aluno e pagamento por Pix e cartão. No ar, funcionando e <b>100% configurável por você</b>.</p>
+    <div class="cta"><a class="btn" href="#valores">Ver investimento</a><a class="btn ghost" href="#funciona">Conhecer o sistema</a></div>
+    <ul class="pills"><li>Pix</li><li>Cartão de crédito</li><li>Recorrência</li></ul>
+  </div>
+  <div class="devices rv" aria-hidden="true">
+    <div class="laptop"><div class="bar"><i></i><i></i><i></i></div><div class="screen">
+      <div class="m-nav"><b></b><span></span><span></span><span></span></div>
+      <div class="m-hero"><b></b><b class="s"></b><span class="mb"></span></div>
+      <div class="m-tags"><em>EQUILÍBRIO</em><em>TÉCNICA</em><em>EVOLUÇÃO</em></div>
+      <div class="m-cards"><u></u><u></u><u></u></div></div></div>
+    <div class="phone"><div class="screen">
+      <div class="m-hero"><b></b><b class="s"></b><span class="mb"></span></div>
+      <div class="pay"><span>Pix</span><span class="on">Cartão</span></div>
+      <div class="m-cards v"><u></u><u></u></div></div></div>
+  </div>
+</div></section>
+
+<section class="strip"><div class="wrap strip-in rv">
+  <div><b>Pix</b><span>pagamento instantâneo</span></div>
+  <div><b>Cartão</b><span>de crédito</span></div>
+  <div><b>Recorrência</b><span>no cartão, todo mês</span></div>
+  
+</div></section>
+
+<section id="funciona" class="sec"><div class="wrap"><h2>Como o site funciona</h2><div class="como"><div><h3>Para o aluno</h3><ul><li><b>Locais e agendamento</b><span>O aluno entra, vê os locais de aula e agenda a sua.</span></li><li><b>Painel próprio</b><span>Cada aluno tem o seu painel.</span></li><li><b>Aviso de aulas pendentes</b><span>O aluno é avisado das aulas que ainda tem pendentes.</span></li><li><b>Teia e desempenho pessoal</b><span>Um gráfico mostra a evolução de cada aluno.</span></li></ul></div><div><h3>Pagamentos</h3><ul><li><b>Pix ou cartão de crédito</b><span>O aluno escolhe como pagar.</span></li><li><b>Recorrência, o diferencial</b><span>A mensalidade no cartão é cobrada automaticamente.</span></li><li><b>Integração com o banco</b><span>O sistema de pagamento é conectado ao seu banco Felipe.</span></li></ul></div><div><h3>Para o professor</h3><ul><li><b>Painel só do professor</b><span>Área exclusiva e personalizada.</span></li><li><b>Layout totalmente personalizado</b><span>A página com as suas cores, fotos e textos.</span></li></ul></div><figure class="teia"><svg viewBox="-150 -125 300 250" role="img" aria-label="Exemplo de teia de desempenho do aluno">
+<g fill="none" stroke="#c9c7c0"><path d="M0-90 86-28 53 73-53 73-86-28Z"/><path d="M0-60 57-19 35 49-35 49-57-19Z"/><path d="M0-30 29-9 18 24-18 24-29-9Z"/><path d="M0 0V-90M0 0 86-28M0 0 53 73M0 0-53 73M0 0-86-28"/></g>
+<path d="M0-72 71-23 30 41-42 58-49-16Z" fill="#f26a1b55" stroke="#f26a1b" stroke-width="3"/>
+<g font-size="11" font-weight="700" fill="#2a2b2d" text-anchor="middle"><text y="-100">Equilíbrio</text><text x="113" y="-28">Técnica</text><text x="66" y="92">Evolução</text><text x="-66" y="92">Controle</text><text x="-113" y="-28">Presença</text></g></svg><figcaption>Exemplo de teia do aluno</figcaption></figure></div></div></section>
+
+<section id="beneficios" class="sec"><div class="wrap">
+  <p class="eyebrow rv">Benefícios</p><h2 class="rv">Tudo o que o seu negócio precisa, <span class="grad">em um só sistema.</span></h2>
+  <div class="grid g4">
+  <article class="card rv"><span class="num">01</span><h3>Vitrine que vende</h3><p>Página inicial com planos, locais e horários visíveis sem precisar de login.</p></article><article class="card rv"><span class="num">02</span><h3>Pix e cartão integrados</h3><p>O cliente escolhe o plano e paga na hora, do jeito que preferir.</p></article><article class="card rv"><span class="num">03</span><h3>Cobrança recorrente</h3><p>Mensalidades no cartão renovam automaticamente.</p></article><article class="card rv"><span class="num">04</span><h3>Área do aluno</h3><p>Próxima aula, reservas e dependentes em um painel feito para qualquer dispositivos.</p></article><article class="card rv"><span class="num">05</span><h3>Painel administrativo</h3><p>Alunos, aulas, pagamentos e financeiro em um só lugar.</p></article><article class="card rv"><span class="num">06</span><h3>Equipe com permissões</h3><p>Cada colaborador vê só o que precisa. Você cria, troca senha, desativa ou exclui.</p></article><article class="card rv"><span class="num">07</span><h3>Personalização total</h3><p>Cores, fotos, textos, tags e cards mudam por um painel, sem programar.</p></article><article class="card rv"><span class="num">08</span><h3>Acesso seguro</h3><p>Login protegido para alunos e equipe, com senhas e permissões sob seu controle.</p></article>
+  </div>
+</div></section>
+
+<section id="pagamentos" class="sec alt"><div class="wrap">
+  <p class="eyebrow rv">Pagamentos</p><h2 class="rv">Receba do jeito que o cliente <span class="grad">prefere.</span></h2>
+  <div class="grid g3">
+  <article class="card pay-card rv"><div class="ico">1</div><h3>Pix</h3><p>Pagamento instantâneo. O cliente paga em segundos e a confirmação é imediata.</p></article><article class="card pay-card rv"><div class="ico">2</div><h3>Cartão de crédito</h3><p>Checkout seguro, com a praticidade que o aluno já conhece.</p></article><article class="card pay-card rv"><div class="ico">3</div><h3>Recorrência no cartão</h3><p>A mensalidade é cobrada sozinha todo mês. Menos cobrança manual, menos inadimplência.</p></article>
+  </div>
+</div></section>
+
+<section id="controle" class="sec"><div class="wrap split">
+  <div class="rv"><p class="eyebrow">Você no controle</p>
+    <h2>O visual é <span class="grad">seu.</span> Sem depender de ninguém.</h2>
+    <p class="lead">Depois do site no ar, quem configura é você, direto no painel. Mudou a campanha, a cor ou a foto? Troca na hora e publica.</p></div>
+  <ul class="chips rv"><li>Layout e textos das seções</li><li>Cores do site</li><li>Cores dos cards de aula</li><li>Logo, banner e fotos</li><li>Comentários e depoimentos</li><li>Carrossel de tags</li><li>Planos e preços</li><li>Horários e locais</li><li>Perguntas frequentes</li><li>WhatsApp e Instagram</li><li>Equipe e permissões</li><li>Cores do painel do aluno</li><li class="more">e muito mais</li></ul>
+</div></section>
+
+<section id="valores" class="sec alt"><div class="wrap">
+  <p class="eyebrow rv">Investimento</p><h2 class="rv">Simples, transparente e <span class="grad">sem surpresa.</span></h2>
+  <div class="seg rv" role="group" aria-label="Domínio">
+    <button class="on" data-dom="own" type="button">Já tenho domínio</button>
+    <button data-dom="new" type="button">Preciso de domínio</button>
+  </div>
+  <div class="grid g2 price-grid">
+    <article class="card price big rv"><span class="tag">Implementação · pagamento único</span>
+      <div class="amount"><small>R$</small><b id="setup" data-v="1000">1.000,00</b></div>
+      <p class="note" id="setup-note">Você já tem um domínio próprio.</p>
+      <ul class="ticks"><li>Instalação no servidor</li><li>Conexão com o banco de dados</li><li>Site pronto no ar e funcionando</li><li id="dom-line" hidden>Registro do domínio</li></ul></article>
+    <article class="card price rv"><span class="tag">Mensalidade</span>
+      <div class="amount"><small>R$</small><b>300,00</b><em>/mês</em></div>
+      <p class="note">Cobrada a partir de 30 dias após a data de instalação.</p>
+      <ul class="ticks"><li>Site no ar todos os meses</li><li>Servidor e banco de dados funcionando</li><li>Você atualiza o conteúdo quando quiser, pelo painel</li></ul></article>
+  </div>
+  <p class="fine rv">Layout, cores, fotos, comentários, textos, planos e demais conteúdos são configurados pelo próprio cliente no painel. Não fazem parte da implementação.</p>
+
+  <div class="steps rv"><div class="step"><i>1</i><b>Aprovação</b><span>Você aprova a proposta e define o domínio.</span></div><div class="step"><i>2</i><b>Instalação</b><span>Servidor, banco de dados e site no ar.</span></div><div class="step"><i>3</i><b>Sua configuração</b><span>Você personaliza tudo pelo painel, no seu ritmo.</span></div><div class="step"><i>4</i><b>Dia 30</b><span>Começa a mensalidade, 30 dias após a instalação.</span></div></div>
+</div></section>
+
+<section class="sec"><div class="wrap"><div class="final rv">
+  <h2>Vamos colocar <span data-client></span> no ar?</h2>
+  <p class="lead">Fale comigo e aprovamos hoje. A instalação começa assim que você confirmar.</p>
+  <div class="cta c"><a class="btn" id="wa" href="https://wa.me/5511976867056?text=Quero%20aprovar%20a%20proposta" target="_blank" rel="noopener">Aprovar proposta no WhatsApp</a></div>
+  <p class="sign">Vinicius Macedo & Alisson Cruz · Desenvolvedor Full Stack</p>
+</div></div></section>
+</main>
+
+<footer class="foot"><div class="wrap">Proposta emitida em 21/12/2026 · Felipe</div></footer>
+<a class="fab btn" href="#valores">Ver valores</a>
+<script>const P={"days_to_first_bill": 30, "month": 300, "setup": 1000, "setup_domain": 1500};const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const brl=v=>v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// personalização por URL: ?cliente=Nome
+const nome=new URLSearchParams(location.search).get('cliente');
+if(nome)$$('[data-client]').forEach(e=>e.textContent=nome);
+// aparecer ao rolar
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+$$('.rv').forEach((e,i)=>{e.style.setProperty('--d',(i%4)*70+'ms');reduce?e.classList.add('in'):io.observe(e)});
+// brilho que segue o cursor nos cards
+$$('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')}));
+// valor da implementação com/sem domínio
+const out=$('#setup');let cur=P.setup;
+function tween(to){if(reduce){out.textContent=brl(to);cur=to;return}
+  const from=cur,t0=performance.now();cur=to;
+  (function f(t){const k=Math.min(1,(t-t0)/450),e=1-Math.pow(1-k,3);out.textContent=brl(from+(to-from)*e);if(k<1)requestAnimationFrame(f)})(t0)}
+$$('.seg button').forEach(b=>b.addEventListener('click',()=>{
+  $$('.seg button').forEach(x=>x.classList.toggle('on',x===b));
+  const novo=b.dataset.dom==='new';
+  tween(novo?P.setup_domain:P.setup);
+  $('#setup-note').textContent=novo?'Implementação completa + registro do domínio.':'Você já tem um domínio próprio.';
+  $('#dom-line').hidden=!novo}));</script>
+</body></html>
